@@ -1,0 +1,14 @@
+/* Education Section */
+.education { padding: var(--spacing-3xl) 0; background: var(--bg-secondary); }
+.education-timeline { margin-top: var(--spacing-2xl); }
+.education-item { display: flex; gap: var(--spacing-lg); margin-bottom: var(--spacing-2xl); }
+.education-marker { display: flex; flex-direction: column; align-items: center; }
+.marker-dot { width: 20px; height: 20px; background: var(--primary-color); border-radius: 50%; }
+.marker-line { width: 2px; height: 100px; background: var(--border-color); margin-top: var(--spacing-sm); }
+.education-content { flex: 1; background: var(--bg-primary); padding: var(--spacing-lg); border-radius: var(--radius-lg); border: 1px solid var(--border-color); }
+.education-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--spacing-md); }
+.education-degree { color: var(--text-primary); font-size: 1.2rem; }
+.education-duration { background: var(--primary-color); color: white; padding: var(--spacing-xs) var(--spacing-sm); border-radius: var(--radius-sm); font-size: 0.9rem; }
+.education-institution { color: var(--primary-color); margin-bottom: var(--spacing-sm); }
+.education-grade { color: var(--text-muted); margin-bottom: var(--spacing-md); font-weight: 500; }
+.education-highlights li { color: var(--text-secondary); margin-bottom: var(--spacing-xs); }

@@ -1,0 +1,21 @@
+/* Resume Section */
+.resume { padding: var(--spacing-3xl) 0; background: var(--bg-secondary); }
+.resume-content { display: grid; grid-template-columns: 2fr 1fr; gap: var(--spacing-3xl); margin-top: var(--spacing-2xl); }
+.resume-preview { background: var(--bg-primary); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); }
+.resume-document { padding: var(--spacing-2xl); }
+.resume-header { text-align: center; margin-bottom: var(--spacing-2xl); padding-bottom: var(--spacing-lg); border-bottom: 2px solid var(--border-color); }
+.resume-header h3 { color: var(--text-primary); font-size: 1.5rem; margin-bottom: var(--spacing-xs); }
+.resume-section { margin-bottom: var(--spacing-lg); }
+.resume-section h4 { color: var(--primary-color); margin-bottom: var(--spacing-sm); font-size: 1.1rem; }
+.skills-summary { display: flex; gap: var(--spacing-xs); flex-wrap: wrap; }
+.skills-summary span { background: var(--bg-secondary); padding: var(--spacing-xs) var(--spacing-sm); border-radius: var(--radius-sm); font-size: 0.8rem; color: var(--text-secondary); }
+.resume-buttons { display: flex; flex-direction: column; gap: var(--spacing-md); margin-bottom: var(--spacing-lg); }
+.resume-btn { padding: var(--spacing-md) var(--spacing-lg); border: none; border-radius: var(--radius-md); font-weight: 600; cursor: pointer; transition: all var(--transition-fast); text-align: center; }
+.download-btn { background: var(--gradient-primary); color: white; }
+.view-btn { background: transparent; color: var(--primary-color); border: 2px solid var(--primary-color); }
+.resume-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.resume-highlights { margin-top: var(--spacing-3xl); }
+.highlights-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--spacing-lg); margin-top: var(--spacing-lg); }
+.highlight-item { text-align: center; padding: var(--spacing-lg); background: var(--bg-primary); border-radius: var(--radius-lg); }
+.highlight-icon { font-size: 2rem; margin-bottom: var(--spacing-sm); }
+@media (max-width: 968px) { .resume-content { grid-template-columns: 1fr; } .highlights-grid { grid-template-columns: 1fr; } }
